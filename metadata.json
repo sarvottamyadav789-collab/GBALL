@@ -1,0 +1,8 @@
+{
+  "name": "Remix gyan gs v2",
+  "description": "Online learning portal for Gyan Bindu Academy courses, video lectures, live classes, PDFs, notes, and study material.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
